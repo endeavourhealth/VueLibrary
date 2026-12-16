@@ -6,6 +6,7 @@ import { RecentActivityItemSchema } from "./RecentActivityItem";
 
 export const UserSchema = z.strictObject({
   id: z.string(),
+  owner: z.string().optional(),
   type: z.string(),
   username: z.string(),
   displayName: z.string().optional(),
